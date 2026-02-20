@@ -1,0 +1,23 @@
+{
+  "name": "setu",
+  "version": "1.0.0",
+  "description": "CLI URL shortener with SQLite storage and Express redirect server",
+  "type": "module",
+  "bin": {
+    "setu": "./bin/setu.js"
+  },
+  "scripts": {
+    "start": "node bin/setu.js",
+    "serve": "node bin/setu.js serve"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.3",
+    "boxen": "^7.1.1",
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0",
+    "date-fns": "^3.3.1",
+    "express": "^4.18.3",
+    "nanoid": "^5.0.7",
+    "ora": "^8.0.1"
+  }
+}
